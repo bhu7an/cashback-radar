@@ -1,0 +1,25 @@
+atm_id,area,sales_rep,first_transactions,offer_shown,second_transactions,cashback_paid,cashback_failed,second_transactions_last_week,field_note,expected_owner,expected_cause
+ATM001,Kengeri,Ravi,420,118,31,30,1,96,Screen pe offer nahi dikh raha,tech,offer_not_shown
+ATM002,Hebbal,Ravi,510,492,128,97,31,131,,payments,cashback_failing
+ATM003,Tumakuru,Suma,380,361,29,29,0,33,Customers ge offer gotte illa,sales,low_awareness
+ATM004,Mandya,Suma,260,248,22,22,0,64,"Poster is torn, guard does not know about the offer",sales,low_awareness
+ATM005,Hosur,Arul,340,330,41,40,1,88,"ATM had no cash for 3 days, refilled on Saturday",wait,atm_down
+ATM006,Salem,Arul,18,17,1,1,0,2,"New machine, started Thursday",wait,other
+ATM007,Nashik,Imran,455,440,120,119,1,118,"Customer says 10 rupees not received, came twice",payments,cashback_failing
+ATM008,Dhule,Imran,290,102,20,20,0,61,Software update was done on Tuesday,tech,offer_not_shown
+ATM009,Latur,Priya,330,321,35,35,0,41,"Another ATM opened opposite, people go there now",sales,other
+ATM010,Guntur,Kiran,610,588,150,108,42,149,Festival rush,payments,cashback_failing
+ATM011,Nellore,Kiran,240,0,0,0,0,52,,tech,offer_not_shown
+ATM012,Kadapa,Kiran,275,266,26,26,0,30,,sales,low_awareness
+ATM013,Kalaburagi,Suma,300,291,30,30,0,71,"Card reader kharab hai, 4 din se. Abhi tak theek nahi hua",tech,atm_down
+ATM014,Erode,Arul,350,338,92,91,1,90,"Everything fine, guard is telling customers",wait,other
+ATM015,Solapur,Priya,410,396,44,34,10,101,People say they did not get last time's cashback so they don't trust it,payments,cashback_failing
+ATM016,Udupi,Ravi,215,209,21,21,0,58,College closed for Christmas holidays,wait,other
+ATM017,Satara,Priya,365,205,48,47,1,84,Offer screen comes but disappears very fast,tech,offer_not_shown
+ATM018,Hassan,Suma,325,314,33,33,0,36,"Mostly elderly customers, they take cash and leave before reading the screen",sales,low_awareness
+ATM019,Mysuru,Suma,480,468,131,129,2,127,,,
+ATM020,Hubballi,Ravi,395,384,101,100,1,99,,,
+ATM021,Vellore,Arul,310,300,79,79,0,81,,,
+ATM022,Jalgaon,Imran,365,352,90,88,2,86,,,
+ATM023,Kurnool,Kiran,290,281,74,73,1,70,,,
+ATM024,Sangli,Priya,440,429,118,117,1,112,,,
