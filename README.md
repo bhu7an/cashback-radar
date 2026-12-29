@@ -2,7 +2,7 @@
 
 An AI workflow in n8n that finds why an ATM cashback offer is failing, and sends each problem to the team that can fix it.
 
-![Scorecard from the first run](preview%20%281%29.webp)
+![Scorecard from the first run](preview.webp)
 
 ## The problem
 
@@ -34,7 +34,7 @@ First run with Gemini, on 18 made-up cases:
 | Missed money problems | 1 | 0 |
 | Found the right cause | 17 / 18 | Same |
 
-![Scorecard from the first run](preview(1).webp)
+![Scorecard from the first run](preview%20%281%29.webp)
 
 **The miss:** a customer said their cashback never arrived, but only 1 of 120 had failed that week, so the AI said to leave it. A rule caught the complaint and sent it to payments.
 
