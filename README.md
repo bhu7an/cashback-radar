@@ -2,7 +2,7 @@
 
 An AI workflow in n8n that finds why an ATM cashback offer is failing, and sends each problem to the team that can fix it.
 
-![How Cashback Radar works](preview.webp)
+![Scorecard from the first run](preview%20%281%29.webp)
 
 ## The problem
 
